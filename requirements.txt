@@ -1,0 +1,8 @@
+# Tested on Windows with Python 3.11.9. Use Python 3.11 or newer.
+anthropic==2.20.0
+sentence-transformers==6.3.0
+chromadb==1.5.9
+pypdf==6.21.4
+gradio==6.33.0
+python-dotenv==1.2.4
+numpy==2.4.6
